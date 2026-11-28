@@ -1,0 +1,13 @@
+# Compiled binaries
+bank
+bank.exe
+*.o
+
+# Editor / OS files
+.vscode/
+.DS_Store
+
+# Keep the data files in Git if you want sample data tracked.
+# Uncomment these lines if you prefer not to commit local banking data:
+# data/accounts.txt
+# data/transactions.txt
